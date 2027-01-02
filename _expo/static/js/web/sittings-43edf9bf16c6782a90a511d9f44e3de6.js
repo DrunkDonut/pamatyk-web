@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),o=r(d[2]),u=r(d[3]);function c(){const{id:c,period:s}=(0,t.useLocalSearchParams)();return(0,u.jsx)(o.MemberSittingsScreen,{id:Number(c),period:(0,n.scopeFrom)(s)})}},787,[831,818,873,6]);
